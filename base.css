@@ -1,0 +1,17 @@
+th {
+    border: 1px solid grey;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid grey;
+}
+
+.mister {
+    text-align: center;
+}
+
+
